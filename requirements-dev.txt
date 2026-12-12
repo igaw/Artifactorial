@@ -8,7 +8,7 @@ asgiref==3.13.0
     # via
     #   -c requirements.txt
     #   django
-black==26.10.1
+black==26.12.0
     # via -r requirements-dev.in
 certifi==2026.10.23
     # via
@@ -18,7 +18,7 @@ click==8.5.1
     # via black
 coverage==7.17.3
     # via pytest-cov
-django==5.2.19
+django==5.2.20
     # via
     #   -c requirements.txt
     #   -r requirements.in
@@ -42,11 +42,11 @@ pluggy==1.7.0
     # via
     #   pytest
     #   pytest-cov
-psycopg==3.3.9
+psycopg==3.3.10
     # via
     #   -c requirements.txt
     #   -r requirements.in
-psycopg-binary==3.3.9
+psycopg-binary==3.3.10
     # via
     #   -c requirements.txt
     #   psycopg
@@ -63,11 +63,11 @@ pytest-django==4.14.0
     # via -r requirements-dev.in
 pytokens==0.4.1
     # via black
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via
     #   -c requirements.txt
     #   -r requirements.in
-ruff==0.17.5
+ruff==0.17.6
     # via -r requirements-dev.in
 sentry-sdk==2.75.0
     # via
