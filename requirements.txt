@@ -8,15 +8,15 @@ asgiref==3.13.0
     # via django
 certifi==2026.10.23
     # via sentry-sdk
-django==5.2.19
+django==5.2.20
     # via -r requirements.in
 gunicorn==27.0.1
     # via -r requirements.in
-psycopg==3.3.9
+psycopg==3.3.10
     # via -r requirements.in
-psycopg-binary==3.3.9
+psycopg-binary==3.3.10
     # via psycopg
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via -r requirements.in
 sentry-sdk==2.75.0
     # via -r requirements.in
