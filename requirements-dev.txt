@@ -18,7 +18,7 @@ click==8.5.1
     # via black
 coverage==7.17.3
     # via pytest-cov
-django==5.2.19
+django==5.2.20
     # via
     #   -c requirements.txt
     #   -r requirements.in
