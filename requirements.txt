@@ -8,7 +8,7 @@ asgiref==3.13.0
     # via django
 certifi==2026.10.23
     # via sentry-sdk
-django==5.2.19
+django==5.2.20
     # via -r requirements.in
 gunicorn==27.0.1
     # via -r requirements.in
